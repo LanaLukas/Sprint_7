@@ -1,0 +1,5 @@
+BASE_URL = 'https://qa-scooter.praktikum-services.ru/api/v1'
+ORDERS_URL = f'{BASE_URL}/orders'
+CREATE_COURIER_URL = f'{BASE_URL}/courier'
+COURIER_LOGIN_URL = f'{BASE_URL}/courier/login'
+DELETE_COURIER_URL = f'{BASE_URL}/courier/{{courier_id}}'
